@@ -30,6 +30,12 @@ const gallery = [
   { title: "Custom Storage", category: "Interior Design", image: "/gallery/custom-wood-storage.jpg" },
 ];
 
+const videos = [
+  { src: "/videos/baith.mp4", label: "Baith Al Khour Furniture interior work" },
+  { src: "/videos/miniature-bed-showcase.mp4", label: "Upholstered bed design showcase" },
+  { src: "/videos/lounge-chair-showcase.mp4", label: "Lounge chair furniture showcase" },
+];
+
 export default function StickyFeatures() {
   return (
     <section id="features" className={styles.sectionContainer}>
@@ -105,13 +111,15 @@ export default function StickyFeatures() {
           </div>
         </ScrollReveal>
 
-        <div className={styles.videoSection}>
-          <ScrollReveal direction="up" delay={0.2}>
-            <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label="Baith Al Khour Furniture interior work">
-              <source src="/videos/baith.mp4" type="video/mp4" />
-              Your browser does not support video playback.
-            </video>
-          </ScrollReveal>
+        <div className={styles.videoSection} role="region" aria-label="Furniture videos" tabIndex={0}>
+          {videos.map((video, index) => (
+            <ScrollReveal key={video.src} direction="up" delay={0.1 + index * 0.1} className={styles.videoCard}>
+              <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label={video.label}>
+                <source src={video.src} type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+            </ScrollReveal>
+          ))}
         </div>
       </div>
     </section>

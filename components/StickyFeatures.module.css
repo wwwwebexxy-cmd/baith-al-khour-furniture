@@ -167,16 +167,22 @@
 }
 
 .videoSection {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 230px));
   justify-content: center;
+  gap: 1.5rem;
   margin-top: 1.25rem;
   padding-top: 2rem;
   background: linear-gradient(90deg, transparent, rgba(149, 98, 0, 0.35), transparent) center top / min(100%, 460px) 1px no-repeat;
 }
 
+.videoCard {
+  min-width: 0;
+}
+
 .mainVideo {
   display: block;
-  width: min(100%, 230px);
+  width: 100%;
   height: auto;
   aspect-ratio: 478 / 850;
   margin: 0 auto;
@@ -200,8 +206,16 @@
   .sliderTrack { --marquee-offset: 0.5rem; gap: 1rem; }
   .slideCard { width: 280px; min-height: 350px; flex-basis: 280px; }
   .slideImage { height: 240px; }
-  .videoSection { margin-top: 1rem; }
-  .mainVideo { width: min(100%, 200px); }
+  .videoSection {
+    grid-template-columns: repeat(3, 200px);
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+  .videoCard { scroll-snap-align: start; }
 }
 
 @media (max-width: 380px) {
