@@ -31,13 +31,14 @@ export default function Footer() {
 
         <div className={styles.linksGroup}>
           <h4 className={styles.columnTitle}>Visit Us</h4>
-          <p className={styles.link}>Louloulia, Sharjah, UAE</p>
-          <p className={styles.link} lang="ar" dir="rtl">اللولية، الشارقة، الإمارات العربية المتحدة</p>
+          <p className={styles.link}>Khorfakkan Main Street, Louloulia, Sharjah, UAE</p>
+          <p className={styles.link} lang="ar" dir="rtl">خورفكان، الشارع العام، لولولية، الشارقة، الإمارات العربية المتحدة</p>
         </div>
 
         <div className={styles.linksGroup}>
           <h4 className={styles.columnTitle}>Contact</h4>
           <a href="tel:+971566608622" className={styles.link}>+971 56 660 8622</a>
+          <a href="tel:+971545026916" className={styles.link}>+971 54 502 6916</a>
           <a href="https://wa.me/971566608622" className={styles.link} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>
       </div>

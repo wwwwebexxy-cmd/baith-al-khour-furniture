@@ -38,9 +38,10 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "FurnitureStore",
   "name": "Baith Al Khour Furniture",
-  "telephone": "+971566608622",
+  "telephone": ["+971566608622", "+971545026916"],
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Khorfakkan Main Street",
     "addressLocality": "Louloulia",
     "addressRegion": "Sharjah",
     "addressCountry": "AE"

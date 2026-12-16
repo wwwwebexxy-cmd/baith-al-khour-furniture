@@ -17,7 +17,7 @@ export default function ServiceCarousel() {
     <section className="py-20 overflow-hidden" id="services">
       <div className="container mb-12">
         <ScrollReveal direction="up" delay={0.1}>
-          <h2 className="section-title text-gradient text-center">Our Services</h2>
+          <h2 className="section-title text-gradient text-center">Our Services &amp; Work</h2>
         </ScrollReveal>
         <ScrollReveal direction="up" delay={0.2}>
           <p className="section-subtitle text-center mx-auto">
