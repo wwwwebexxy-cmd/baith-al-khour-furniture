@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {
@@ -11,8 +12,14 @@ export default function Navbar() {
     <nav className={styles.navbar}>
       <div className={styles.navContainer}>
         <div className={styles.logo}>
-          <Link href="#home">
-            <img src="/logo-shapes-shade.png" alt="Shapes and Shades Logo" style={{ height: '60px', width: 'auto', display: 'block' }} />
+          <Link href="#home" aria-label="Baith Al Khour Furniture home">
+            <Image
+              src="/baith-al-khour-logo.png"
+              alt="Baith Al Khour Furniture logo"
+              width={1254}
+              height={1254}
+              className={styles.logoImage}
+            />
           </Link>
         </div>
 

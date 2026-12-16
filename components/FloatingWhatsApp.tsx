@@ -6,7 +6,7 @@ import styles from "./FloatingWhatsApp.module.css";
 export default function FloatingWhatsApp() {
   return (
     <a
-      href="https://wa.me/971545784247"
+      href="https://wa.me/971566608622"
       target="_blank"
       rel="noopener noreferrer"
       className={styles.floatingBtn}

@@ -8,14 +8,14 @@ export default function About() {
         <div className={styles.imageWrapper}>
           <ScrollReveal direction="right" className={styles.imageMain}>
             <img 
-              src="/about-image.jpg" 
+              src="/services/interior-design.png"
               alt="Beautifully designed living room" 
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />
           </ScrollReveal>
           <ScrollReveal direction="left" delay={0.3} className={styles.imageOverlap}>
             <img 
-              src="/about-image-2.jpg" 
+              src="/services/sofas.png"
               alt="Interior design detail" 
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />
@@ -26,16 +26,16 @@ export default function About() {
             <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>About Us</h2>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.2}>
-            <h3 className={styles.heading}>WE ARE A CREATIVE INTERIOR DECORATOR LOCATED IN AL AIN-ABU DHABI</h3>
+            <h3 className={styles.heading}>FURNITURE AND INTERIORS IN LOULOULIA, SHARJAH</h3>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.3}>
             <p className={styles.paragraph}>
-              We offer a complete suite of interior design, joinery, and outdoor shade solutions. From full turn-key commercial fit-outs to bespoke residential soft furnishings, we bring your vision to life with precision and quality materials.
+              Baith Al Khour Furniture creates inviting spaces with carefully chosen materials, comfortable seating, tailored curtains, and distinctive carpets.
             </p>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.4}>
             <p className={styles.paragraph}>
-              Shapes and Shades Interior Design is a full-service studio based in Al Ain, Abu Dhabi. We combine interior design with in-house custom furniture manufacturing — sofas, beds, wardrobes, curtains, and blinds — so every space we touch is designed and built as one cohesive vision.
+              Whether you are choosing a new sofa, refreshing an existing piece, or planning a complete room, our team can help bring the details together.
             </p>
           </ScrollReveal>
         </div>

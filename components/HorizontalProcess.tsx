@@ -50,7 +50,7 @@ const HorizontalProcess = () => {
   return (
     <section
       ref={sectionRef}
-      className="relative h-screen w-full overflow-hidden bg-zinc-950 text-white flex items-center"
+      className="relative h-screen w-full overflow-hidden bg-[var(--surface-alt)] text-[var(--foreground)] flex items-center"
     >
       {/* 
         The wrapper width is 400% of the parent section.
@@ -63,19 +63,19 @@ const HorizontalProcess = () => {
             className="h-full w-1/4 flex flex-col justify-center px-6 md:px-16 lg:px-32 xl:px-48 2xl:px-80 relative"
           >
             {/* Background large step number */}
-            <h2 className="text-[28vw] md:text-[25vw] xl:text-[22vw] 2xl:text-[18vw] font-black leading-none text-zinc-900 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10 select-none">
+            <h2 className="text-[28vw] md:text-[25vw] xl:text-[22vw] 2xl:text-[18vw] font-black leading-none text-[var(--watermark)] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10 select-none">
               {card.step}
             </h2>
 
             {/* Content */}
             <div className="z-10">
-              <span className="text-lg md:text-2xl lg:text-3xl 2xl:text-5xl text-emerald-400 font-mono mb-2 md:mb-4 2xl:mb-8 block">
+              <span className="text-lg md:text-2xl lg:text-3xl 2xl:text-5xl text-[var(--primary)] font-mono mb-2 md:mb-4 2xl:mb-8 block">
                 Step // {card.step}
               </span>
               <h3 className="text-4xl sm:text-5xl md:text-6xl lg:text-8xl 2xl:text-[10rem] font-bold mb-4 md:mb-6 2xl:mb-10 tracking-tight">
                 {card.title}.
               </h3>
-              <p className="text-base sm:text-lg md:text-2xl lg:text-3xl 2xl:text-5xl text-zinc-400 max-w-sm sm:max-w-xl md:max-w-3xl 2xl:max-w-6xl leading-relaxed">
+              <p className="text-base sm:text-lg md:text-2xl lg:text-3xl 2xl:text-5xl text-[var(--text-muted)] max-w-sm sm:max-w-xl md:max-w-3xl 2xl:max-w-6xl leading-relaxed">
                 {card.desc}
               </p>
             </div>

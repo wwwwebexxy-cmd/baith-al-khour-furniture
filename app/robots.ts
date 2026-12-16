@@ -20,6 +20,5 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       }
     ],
-    sitemap: "https://shapesandshades.ae/sitemap.xml",
   };
 }

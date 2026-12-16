@@ -1,12 +1,18 @@
 :root {
-  --background: #000000;
-  --foreground: #ffffff;
-  --primary: #c5a880;
-  --primary-glow: rgba(197, 168, 128, 0.5);
-  --secondary: #e6d3b3;
-  --card-bg: rgba(255, 255, 255, 0.05);
-  --card-border: rgba(255, 255, 255, 0.1);
-  --text-muted: #a1a1aa;
+  color-scheme: light;
+  --background: #fff9ed;
+  --surface: #fffdf8;
+  --surface-alt: #fff1cf;
+  --foreground: #4c3518;
+  --primary: #956200;
+  --primary-hover: #744900;
+  --primary-glow: rgba(149, 98, 0, 0.2);
+  --secondary: #dcb13f;
+  --card-bg: #fffdf8;
+  --card-border: rgba(131, 91, 24, 0.2);
+  --text-muted: #766246;
+  --watermark: rgba(149, 98, 0, 0.1);
+  --shadow-color: rgba(76, 53, 24, 0.16);
 }
 
 html {
@@ -42,7 +48,7 @@ button {
 
 /* Gradient text utility */
 .text-gradient {
-  background: linear-gradient(to right, var(--primary), var(--secondary));
+  background: linear-gradient(to right, var(--primary), #bd8a20);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

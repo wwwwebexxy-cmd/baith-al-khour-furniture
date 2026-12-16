@@ -18,63 +18,33 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shapes & Shades Interior Design | Premium Aesthetics in Al Ain",
-  description: "Elevating your living spaces with bespoke interior design and premium aesthetics. Based in Al Ain, Abu Dhabi, UAE.",
-  keywords: ["Interior Design", "Bespoke Interiors", "Shapes and Shades", "Al Ain Interior Design", "Abu Dhabi Interiors", "UAE", "Premium Aesthetics", "Home Decor", "Commercial Design", "Shapes and Shades LLC SPC"],
+  title: "Baith Al Khour Furniture | Sofas & Interiors in Sharjah",
+  description: "Discover sofas, upholstery, carpets, curtains, and interior design at Baith Al Khour Furniture in Louloulia, Sharjah, UAE.",
+  keywords: ["Baith Al Khour Furniture", "Sharjah furniture", "sofas", "upholstery", "carpets", "curtains", "interior design"],
   openGraph: {
-    title: "Shapes & Shades Interior Design",
-    description: "Elevating your living spaces with bespoke interior design and premium aesthetics. Based in Al Ain.",
-    url: "https://shapesandshades.ae/",
-    siteName: "Shapes & Shades Interior Design",
-    images: [
-      {
-        url: "https://shapesandshades.ae/logo-shapes-shade.png",
-        width: 1200,
-        height: 630,
-        alt: "Shapes & Shades Interior Design Logo",
-      }
-    ],
+    title: "Baith Al Khour Furniture",
+    description: "Furniture and interiors in Louloulia, Sharjah.",
+    siteName: "Baith Al Khour Furniture",
     locale: "en_AE",
     type: "website",
   },
-  alternates: {
-    canonical: "https://shapesandshades.ae/",
-  },
   other: {
-    "geo.region": "AE-AZ",
-    "geo.placename": "Al Ain",
-    "geo.position": "24.199165;55.763479",
-    "ICBM": "24.199165, 55.763479"
+    "geo.region": "AE-SH",
+    "geo.placename": "Louloulia, Sharjah"
   }
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "InteriorDesignBusiness",
-  "name": "Shapes and Shades Interior Design LLC SPC",
-  "image": "https://shapesandshades.ae/logo-shapes-shade.png",
-  "@id": "https://shapesandshades.ae/",
-  "url": "https://shapesandshades.ae/",
-  "telephone": "+971545784247",
-  "email": "Sales@shapesandshades.ae",
+  "@type": "FurnitureStore",
+  "name": "Baith Al Khour Furniture",
+  "telephone": "+971566608622",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Industrial Area",
-    "addressLocality": "Al Ain",
-    "addressRegion": "Abu Dhabi",
+    "addressLocality": "Louloulia",
+    "addressRegion": "Sharjah",
     "addressCountry": "AE"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 24.1991651,
-    "longitude": 55.763479
-  },
-  "sameAs": [
-    "https://www.instagram.com/shapes_n_shades_interiors",
-    "https://www.facebook.com/share/1CTPYv18Xd/",
-    "https://snapchat.com/t/2mm3iKk8",
-    "https://www.tiktok.com/@shapes.and.shades0"
-  ]
+  }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -84,7 +54,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        <link rel="icon" type="image/webp" href="/favicon.webp" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

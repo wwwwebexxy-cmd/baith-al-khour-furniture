@@ -1,6 +1,6 @@
 "use client";
 
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 import styles from "./Contact.module.css";
 import ScrollReveal from "./ScrollReveal";
 
@@ -14,19 +14,16 @@ export default function Contact() {
           <ScrollReveal direction="right" delay={0.1}>
             <div className={styles.infoBlock}>
               <span className={styles.icon}><FaPhoneAlt /></span>
-              <span className={styles.infoText}>+971 54 578 4247</span>
+              <a className={styles.infoText} href="tel:+971566608622">+971 56 660 8622</a>
             </div>
           </ScrollReveal>
           <ScrollReveal direction="right" delay={0.2}>
             <div className={styles.infoBlock}>
-              <span className={styles.icon}><FaEnvelope /></span>
-              <span className={styles.infoText}>Sales@shapesandshades.ae</span>
-            </div>
-          </ScrollReveal>
-          <ScrollReveal direction="right" delay={0.3}>
-            <div className={styles.infoBlock}>
               <span className={styles.icon}><FaMapMarkerAlt /></span>
-              <span className={styles.infoText}>Industrial Area, Al Ain, Abu Dhabi – UAE</span>
+              <div className={styles.infoText}>
+                <span>Louloulia, Sharjah, UAE</span>
+                <span className={styles.arabicAddress} lang="ar" dir="rtl">اللولية، الشارقة، الإمارات العربية المتحدة</span>
+              </div>
             </div>
           </ScrollReveal>
         </div>
@@ -35,14 +32,14 @@ export default function Contact() {
         <div className={styles.mapColumn}>
           <ScrollReveal direction="left" delay={0.2} style={{ width: '100%', height: '100%' }}>
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3459.1519384709363!2d55.763479!3d24.1991651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e8ab74523a05825%3A0x9c31e236f76e9e12!2sShapes%20and%20shades%20interior%20design%20llc%20spc!5e1!3m2!1sen!2sin!4v1790423411011!5m2!1sen!2sin"
+              src="https://www.google.com/maps?q=Louloulia%2C%20Sharjah%2C%20UAE&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
               allowFullScreen={true}
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
-              title="Google Maps"
+              title="Map of Louloulia, Sharjah"
               className={styles.mapIframe}
             ></iframe>
           </ScrollReveal>

@@ -1,5 +1,5 @@
 .footer {
-  background: rgba(0, 0, 0, 0.8);
+  background: var(--surface-alt);
   border-top: 1px solid var(--card-border);
   padding-top: 4rem;
   margin-top: 4rem;
@@ -23,6 +23,14 @@
   font-weight: 700;
   color: var(--foreground);
   margin-bottom: 1rem;
+}
+
+.logoImage {
+  display: block;
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  clip-path: circle(49% at 50% 50%);
 }
 
 .description {
@@ -76,7 +84,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(149, 98, 0, 0.08);
   color: var(--foreground);
   font-size: 1.25rem;
   transition: all 0.3s ease;
@@ -84,9 +92,9 @@
 
 .socialIcon:hover {
   background: var(--primary);
-  color: #fff;
+  color: var(--surface);
   transform: translateY(-3px);
-  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3); /* matching potential primary color vibe */
+  box-shadow: 0 5px 15px var(--primary-glow);
 }
 
 @media (max-width: 768px) {
@@ -106,6 +114,10 @@
   }
   .logo {
     font-size: 1.25rem;
+  }
+  .logoImage {
+    width: 96px;
+    height: 96px;
   }
   .description {
     font-size: 0.875rem;

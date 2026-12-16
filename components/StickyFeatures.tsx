@@ -1,45 +1,39 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import styles from "./StickyFeatures.module.css";
 import ScrollReveal from "./ScrollReveal";
+import Image from "next/image";
 
 const features = [
   {
     id: 1,
-    title: "Al Ain",
-    description: "Serving residential and commercial clients across Al Ain.",
-    image: "/al_ain_interior.png"
+    title: "Carpets",
+    description: "Warm textures for every room.",
+    image: "/services/carpets.png"
   },
   {
     id: 2,
-    title: "Abu Dhabi",
-    description: "Transforming spaces in the heart of Abu Dhabi.",
-    image: "/abu_dhabi_interior.png"
+    title: "Interior Design",
+    description: "Spaces designed around you.",
+    image: "/services/interior-design.png"
   },
   {
     id: 3,
-    title: "Dubai",
-    description: "Premium interior design services in Dubai.",
-    image: "/dubai_interior.png"
+    title: "Sofas",
+    description: "Comfort in every curve.",
+    image: "/services/sofas.png"
   },
   {
     id: 4,
-    title: "Sharjah",
-    description: "Expert fit-out solutions for Sharjah residents.",
-    image: "/sharjah_interior.png"
+    title: "Upholstery",
+    description: "Renewed with care.",
+    image: "/services/upholstery.png"
   },
   {
     id: 5,
-    title: "Ajman & Um al Quwain",
-    description: "Custom joinery and upholstery across the Northern Emirates.",
-    image: "/ajman_interior.png"
-  },
-  {
-    id: 6,
-    title: "Ras al Khaimah",
-    description: "Delivering bespoke design to Ras al Khaimah.",
-    image: "/rak_interior.png"
+    title: "Curtains",
+    description: "The finishing touch.",
+    image: "/services/curtains.png"
   }
 ];
 
@@ -56,13 +50,16 @@ export default function StickyFeatures() {
             </ScrollReveal>
             <ScrollReveal direction="up" delay={0.3}>
               <p className={styles.description}>
-                WHERE ARE WE SERVE! We provide interior design and fit-out services across the UAE. Explore the regions we actively serve.
+                Visit our showroom in Louloulia, Sharjah, and explore our furniture and interior work.
               </p>
             </ScrollReveal>
           </div>
           <div className={styles.imageContent}>
             <ScrollReveal direction="left" delay={0.2}>
-              <img src="/our-area.jpg" alt="Our Service Area" className={styles.mainImage} />
+              <video className={styles.mainVideo} autoPlay muted loop playsInline preload="metadata" aria-label="Baith Al Khour Furniture interior work">
+                <source src="/videos/baith.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
             </ScrollReveal>
           </div>
         </div>
@@ -72,8 +69,8 @@ export default function StickyFeatures() {
           <div className={styles.sliderContainer}>
           <div className={styles.sliderTrack}>
             {features.concat(features).map((feature, index) => (
-              <div key={`${feature.id}-${index}`} className={styles.slideCard}>
-                <img src={feature.image} alt={feature.title} className={styles.slideImage} />
+              <div key={`${feature.id}-${index}`} className={styles.slideCard} aria-hidden={index >= features.length}>
+                <Image src={feature.image} alt={index >= features.length ? "" : feature.title} width={350} height={200} sizes="(max-width: 768px) 280px, 350px" className={styles.slideImage} />
                 <div className={styles.slideContent}>
                   <h3 className={styles.slideTitle}>{feature.title}</h3>
                   <p className={styles.slideDesc}>{feature.description}</p>

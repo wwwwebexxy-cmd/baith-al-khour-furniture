@@ -9,8 +9,8 @@ export default function Hero() {
           <div className={styles.overlayContent}>
              <ScrollReveal direction="up" delay={0.2}>
                <h1 className={styles.title}>
-                <span style={{ color: 'white' }}>Shaping Spaces</span><br />
-                <span style={{ color: '#c5a880' }}>Shading Lives</span>
+                <span style={{ color: "var(--foreground)" }}>Furniture for Living</span><br />
+                <span style={{ color: "var(--primary)" }}>Spaces to Love</span>
               </h1>
              </ScrollReveal>
           </div>
@@ -19,7 +19,7 @@ export default function Hero() {
            <div className={styles.overlayContentRight}>
               <ScrollReveal direction="up" delay={0.4}>
                 <p className={styles.subtitle}>
-                  Shapes & Shades is a full-service interior design and fit-out studio in Al Ain, UAE — We Dealing with Office Furniture, custom furniture, joinery, Fit-out, upholstery, curtains and blinds, plus shade structures and car parking shades for residential and commercial spaces.
+                  Baith Al Khour Furniture brings sofas, upholstery, carpets, curtains, and thoughtful interior design together in Louloulia, Sharjah.
                 </p>
               </ScrollReveal>
               <ScrollReveal direction="up" delay={0.6}>
