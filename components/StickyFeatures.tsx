@@ -34,30 +34,52 @@ export default function StickyFeatures() {
   return (
     <section id="features" className={styles.sectionContainer}>
       <div className="container">
-
-        {/* Top Split Layout */}
-        <div className={styles.splitLayout}>
-          <div className={styles.textContent}>
-            <ScrollReveal direction="up" delay={0.1}>
-              <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>Our Service Area</h2>
-            </ScrollReveal>
-            <ScrollReveal direction="up" delay={0.3}>
-              <p className={styles.description}>
-                Visit our showroom in Louloulia, Sharjah, and explore our furniture and interior work.
-              </p>
-            </ScrollReveal>
-          </div>
-          <div className={styles.imageContent}>
-            <ScrollReveal direction="left" delay={0.2}>
-              <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label="Baith Al Khour Furniture interior work">
-                <source src="/videos/baith.mp4" type="video/mp4" />
-                Your browser does not support video playback.
-              </video>
-            </ScrollReveal>
-          </div>
+        <div className={styles.serviceIntro}>
+          <ScrollReveal direction="up" delay={0.1}>
+            <p className={styles.arabicEyebrow} lang="ar" dir="rtl">خدماتنا في الشارقة</p>
+            <h2 className={styles.serviceTitle}>Our Service Area</h2>
+            <p className={styles.description}>
+              Visit our showroom in Louloulia, Sharjah, and explore our furniture and interior work.
+            </p>
+          </ScrollReveal>
         </div>
 
-        <ScrollReveal direction="up" delay={0.4}>
+        <div className={styles.serviceImages}>
+          <ScrollReveal direction="up" delay={0.2}>
+            <figure className={styles.serviceImageCard}>
+              <Image
+                src="/service-area/arabic-majlis.webp"
+                alt="Contemporary Arabic majlis with cream upholstered seating, curtains, and carved wood details"
+                width={1536}
+                height={1024}
+                sizes="(max-width: 700px) 100vw, 50vw"
+                className={styles.serviceImage}
+              />
+              <figcaption className={styles.serviceCaption}>
+                <span>Majlis &amp; Upholstery</span>
+                <span lang="ar" dir="rtl">مجالس وتنجيد</span>
+              </figcaption>
+            </figure>
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={0.3}>
+            <figure className={styles.serviceImageCard}>
+              <Image
+                src="/service-area/arabic-interior.webp"
+                alt="Arabic inspired interior with upholstered armchair, tailored drapery, and woven carpet"
+                width={1536}
+                height={1024}
+                sizes="(max-width: 700px) 100vw, 50vw"
+                className={styles.serviceImage}
+              />
+              <figcaption className={styles.serviceCaption}>
+                <span>Interiors &amp; Curtains</span>
+                <span lang="ar" dir="rtl">ديكور وستائر</span>
+              </figcaption>
+            </figure>
+          </ScrollReveal>
+        </div>
+
+        <ScrollReveal direction="up" delay={0.2}>
           <div className={styles.sliderContainer} role="region" aria-label="Furniture and interior gallery" tabIndex={0}>
             <div className={styles.sliderTrack}>
               {[...gallery, ...gallery].map((item, index) => {
@@ -68,7 +90,7 @@ export default function StickyFeatures() {
                       src={item.image}
                       alt={duplicate ? "" : item.title}
                       width={350}
-                      height={200}
+                      height={280}
                       sizes="(max-width: 768px) 280px, 350px"
                       className={styles.slideImage}
                     />
@@ -83,6 +105,14 @@ export default function StickyFeatures() {
           </div>
         </ScrollReveal>
 
+        <div className={styles.videoSection}>
+          <ScrollReveal direction="up" delay={0.2}>
+            <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label="Baith Al Khour Furniture interior work">
+              <source src="/videos/baith.mp4" type="video/mp4" />
+              Your browser does not support video playback.
+            </video>
+          </ScrollReveal>
+        </div>
       </div>
     </section>
   );
