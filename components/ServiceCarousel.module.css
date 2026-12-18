@@ -20,6 +20,10 @@
   box-shadow: 0 4px 20px var(--shadow-color);
 }
 
+.duplicateCard {
+  display: none;
+}
+
 .cardImage {
   display: block;
   width: 100%;
@@ -58,23 +62,38 @@
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .gridContainer {
-    overflow-x: auto;
-    padding: 0 1rem 0.75rem;
-    scroll-padding-inline: 1rem;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
+    overflow: hidden;
+    padding: 0 1rem;
   }
   .grid {
     display: flex;
     width: max-content;
     max-width: none;
+    margin: 0;
     gap: 0.75rem;
+    animation: serviceMarquee 28s linear infinite;
   }
   .card {
     width: min(72vw, 280px);
     flex: 0 0 min(72vw, 280px);
-    scroll-snap-align: start;
   }
+  .duplicateCard {
+    display: block;
+  }
+}
+
+@keyframes serviceMarquee {
+  to { transform: translateX(calc(-50% - 0.375rem)); }
+}
+
+@media (max-width: 768px) and (prefers-reduced-motion: reduce) {
+  .gridContainer {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .grid { animation: none; }
+  .card { scroll-snap-align: start; }
+  .duplicateCard { display: none; }
 }
