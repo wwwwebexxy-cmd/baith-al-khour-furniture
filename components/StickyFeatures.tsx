@@ -41,6 +41,7 @@ const videos = [
   { src: "/videos/baith.mp4", label: "Baith Al Khour Furniture interior work" },
   { src: "/videos/miniature-bed-showcase.mp4", label: "Upholstered bed design showcase" },
   { src: "/videos/lounge-chair-showcase.mp4", label: "Lounge chair furniture showcase" },
+  { src: "/videos/furniture-project-showcase.mp4", label: "Baith Al Khour Furniture project video" },
 ];
 
 export default function StickyFeatures() {
@@ -118,7 +119,7 @@ export default function StickyFeatures() {
           </div>
         </ScrollReveal>
 
-        <div className={styles.videoSection} role="region" aria-label="Furniture videos" tabIndex={0}>
+        <div className={styles.videoSection} role="region" aria-label="Furniture videos">
           {videos.map((video, index) => (
             <ScrollReveal key={video.src} direction="up" delay={0.1 + index * 0.1} className={styles.videoCard}>
               <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label={video.label}>
