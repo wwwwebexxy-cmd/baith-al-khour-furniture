@@ -33,19 +33,14 @@ export default function Contact() {
 
         {/* Right Column: Map */}
         <div className={styles.mapColumn}>
-          <ScrollReveal direction="left" delay={0.2} style={{ width: '100%', height: '100%' }}>
-            <iframe
-              src="https://www.google.com/maps?q=Khorfakkan%20Main%20Street%2C%20Louloulia%2C%20Sharjah%2C%20UAE&output=embed"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen={true}
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-              title="Map of Khorfakkan Main Street, Louloulia, Sharjah"
-              className={styles.mapIframe}
-            ></iframe>
-          </ScrollReveal>
+          <iframe
+            src="https://www.google.com/maps?q=Khorfakkan%20Main%20Street%2C%20Louloulia%2C%20Sharjah%2C%20UAE&output=embed"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            title="Map of Khorfakkan Main Street, Louloulia, Sharjah"
+            className={styles.mapIframe}
+          />
         </div>
 
       </div>
