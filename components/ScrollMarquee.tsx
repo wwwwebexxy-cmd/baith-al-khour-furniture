@@ -4,6 +4,7 @@ import React, { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import styles from "./ScrollMarquee.module.css";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -16,6 +17,8 @@ const ScrollMarquee = () => {
   useGSAP(
     () => {
       if (!textRef.current || !containerRef.current) return;
+
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
       // Animate the text leftwards on scroll
       gsap.to(textRef.current, {
@@ -35,23 +38,14 @@ const ScrollMarquee = () => {
   return (
     <div
       ref={containerRef}
-      className="relative w-full overflow-hidden py-12 md:py-24 2xl:py-32 flex items-center border-y"
-      style={{
-        backgroundColor: "var(--surface-alt)",
-        color: "var(--foreground)",
-        borderColor: "var(--card-border)",
-      }}
+      className={styles.marquee}
     >
       <div
         ref={textRef}
-        className="flex whitespace-nowrap font-black text-[15vw] uppercase leading-none tracking-tighter text-transparent"
-        style={{
-          width: "fit-content",
-          WebkitTextStroke: "2px var(--primary)",
-        }}
+        className={styles.track}
       >
-        <span className="pr-8 md:pr-16 lg:pr-24 2xl:pr-32">BAITH AL KHOUR • FURNITURE • SOFAS • CURTAINS • CARPETS • INTERIOR DESIGN • </span>
-        <span className="pr-8 md:pr-16 lg:pr-24 2xl:pr-32">BAITH AL KHOUR • FURNITURE • SOFAS • CURTAINS • CARPETS • INTERIOR DESIGN • </span>
+        <span>BAITH AL KHOUR • FURNITURE • SOFAS • CURTAINS • CARPETS • INTERIOR DESIGN • </span>
+        <span aria-hidden="true">BAITH AL KHOUR • FURNITURE • SOFAS • CURTAINS • CARPETS • INTERIOR DESIGN • </span>
       </div>
     </div>
   );

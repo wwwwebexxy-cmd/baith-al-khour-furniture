@@ -57,8 +57,7 @@ button {
 
 /* Common Section padding */
 section {
-  padding: 6rem 2rem;
-  min-height: 100vh;
+  padding: clamp(3.5rem, 6vw, 7rem) clamp(1rem, 4vw, 4rem);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -66,20 +65,20 @@ section {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
   width: 100%;
 }
 
 .section-title {
-  font-size: 3rem;
+  font-size: clamp(2rem, 3vw, 3.5rem);
   font-weight: 700;
   margin-bottom: 1rem;
   text-align: center;
 }
 
 .section-subtitle {
-  font-size: 1.25rem;
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
   color: var(--text-muted);
   text-align: center;
   max-width: 600px;
@@ -88,8 +87,7 @@ section {
 
 @media (max-width: 768px) {
   section {
-    padding: 4rem 1rem;
-    min-height: auto;
+    padding: 3.5rem 1rem;
   }
   
   .section-title {

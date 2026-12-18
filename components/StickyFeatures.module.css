@@ -151,6 +151,11 @@
   object-fit: cover;
 }
 
+.productImage {
+  object-fit: contain;
+  background: #fff;
+}
+
 .slideContent {
   padding: 1.5rem;
 }
@@ -203,7 +208,10 @@
 }
 
 @media (max-width: 768px) {
-  .sliderTrack { --marquee-offset: 0.5rem; gap: 1rem; }
+  .sliderContainer { scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .sliderTrack { --marquee-offset: 0.5rem; gap: 1rem; animation: none; }
+  .slideCard { scroll-snap-align: start; }
+  .duplicateCard { display: none; }
   .slideCard { width: 280px; min-height: 350px; flex-basis: 280px; }
   .slideImage { height: 240px; }
   .videoSection {
@@ -226,4 +234,5 @@
   .sliderContainer { overflow-x: auto; scroll-snap-type: x mandatory; }
   .sliderTrack { animation: none; }
   .slideCard { scroll-snap-align: start; }
+  .duplicateCard { display: none; }
 }

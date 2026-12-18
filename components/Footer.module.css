@@ -10,6 +10,7 @@
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 3rem;
+  padding-inline: clamp(1rem, 4vw, 4rem);
   padding-bottom: 3rem;
 }
 

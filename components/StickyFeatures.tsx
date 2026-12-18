@@ -4,7 +4,14 @@ import styles from "./StickyFeatures.module.css";
 import ScrollReveal from "./ScrollReveal";
 import Image from "next/image";
 
-const gallery = [
+type GalleryItem = { title: string; category: string; image: string; product?: boolean };
+
+const gallery: GalleryItem[] = [
+  { title: "Round Coffee Table Set", category: "Wood Furniture", image: "/gallery/round-coffee-table-stools.jpeg", product: true },
+  { title: "Modular Coffee Table", category: "Wood Furniture", image: "/gallery/modular-wood-coffee-table.jpeg", product: true },
+  { title: "Modular Coffee Table Detail", category: "Wood Furniture", image: "/gallery/modular-wood-coffee-table-angle.jpeg", product: true },
+  { title: "Wooden Side Table", category: "Wood Furniture", image: "/gallery/wood-side-table-shelf.jpeg", product: true },
+  { title: "Round Wooden Side Table", category: "Wood Furniture", image: "/gallery/round-wood-side-table.jpeg", product: true },
   { title: "Curved Sofa", category: "Sofas", image: "/gallery/burgundy-curved-sofa.jpg" },
   { title: "Lounge Chairs", category: "Sofas", image: "/gallery/white-lounge-chairs.jpg" },
   { title: "Modular Sofa", category: "Sofas", image: "/gallery/white-modular-sofa.jpg" },
@@ -91,14 +98,14 @@ export default function StickyFeatures() {
               {[...gallery, ...gallery].map((item, index) => {
                 const duplicate = index >= gallery.length;
                 return (
-                  <article key={`${item.image}-${index}`} className={styles.slideCard} aria-hidden={duplicate}>
+                  <article key={`${item.image}-${index}`} className={`${styles.slideCard} ${duplicate ? styles.duplicateCard : ""}`} aria-hidden={duplicate}>
                     <Image
                       src={item.image}
                       alt={duplicate ? "" : item.title}
                       width={350}
                       height={280}
                       sizes="(max-width: 768px) 280px, 350px"
-                      className={styles.slideImage}
+                      className={`${styles.slideImage} ${item.product ? styles.productImage : ""}`}
                     />
                     <div className={styles.slideContent}>
                       <h3 className={styles.slideTitle}>{item.title}</h3>

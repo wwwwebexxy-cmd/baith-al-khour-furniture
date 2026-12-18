@@ -1,6 +1,7 @@
 .heroSection {
   position: relative;
   min-height: 100vh;
+  min-height: 100svh;
   width: 100%;
   overflow: hidden;
   background: var(--background);
@@ -59,7 +60,7 @@
 }
 
 .title {
-  font-size: 5rem;
+  font-size: clamp(4rem, 5vw, 7rem);
   font-weight: 800;
   line-height: 1.1;
   text-shadow: 0 4px 20px rgba(76, 53, 24, 0.12);
@@ -145,6 +146,9 @@
 }
 
 @media (max-width: 1024px) {
+  .heroSection {
+    min-height: max(680px, 100svh);
+  }
   .topLeftImage {
     clip-path: none;
     height: 50%;
@@ -183,7 +187,7 @@
 
 @media (max-width: 480px) {
   .title {
-    font-size: 2.2rem;
+    font-size: clamp(2rem, 9vw, 2.6rem);
   }
   .subtitle {
     font-size: 0.9rem;
