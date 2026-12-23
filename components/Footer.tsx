@@ -31,8 +31,8 @@ export default function Footer() {
 
         <div className={styles.linksGroup}>
           <h4 className={styles.columnTitle}>Visit Us</h4>
-          <p className={styles.link}>Khorfakkan Main Street, Louloulia, Sharjah, UAE</p>
-          <p className={styles.link} lang="ar" dir="rtl">خورفكان، الشارع العام، لولولية، الشارقة، الإمارات العربية المتحدة</p>
+          <p className={styles.link}>Khorfakkan Main Street, Lulayyah, Sharjah, UAE</p>
+          <p className={styles.link} lang="ar" dir="rtl">خورفكان، الشارع العام، اللؤلؤية، الشارقة، الإمارات العربية المتحدة</p>
         </div>
 
         <div className={styles.linksGroup}>

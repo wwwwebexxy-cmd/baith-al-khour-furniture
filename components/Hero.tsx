@@ -19,7 +19,7 @@ export default function Hero() {
            <div className={styles.overlayContentRight}>
               <ScrollReveal direction="up" delay={0.4}>
                 <p className={styles.subtitle}>
-                  Baith Al Khour Furniture brings sofas, upholstery, carpets, curtains, and thoughtful interior design together in Louloulia, Sharjah.
+                  Baith Al Khour Furniture brings sofas, upholstery, carpets, curtains, and thoughtful interior design together in Lulayyah, Sharjah.
                 </p>
               </ScrollReveal>
               <ScrollReveal direction="up" delay={0.6}>

@@ -53,7 +53,7 @@ export default function StickyFeatures() {
             <p className={styles.arabicEyebrow} lang="ar" dir="rtl">خدماتنا في الشارقة</p>
             <h2 className={styles.serviceTitle}>Our Service Area</h2>
             <p className={styles.description}>
-              Visit our showroom in Louloulia, Sharjah, and explore our furniture and interior work.
+              Visit our showroom in Lulayyah, Sharjah, and explore our furniture and interior work.
             </p>
           </ScrollReveal>
         </div>

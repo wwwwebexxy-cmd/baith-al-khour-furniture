@@ -24,8 +24,8 @@ export default function Contact() {
             <div className={styles.infoBlock}>
               <span className={styles.icon}><FaMapMarkerAlt /></span>
               <div className={styles.infoText}>
-                <span>Khorfakkan Main Street, Louloulia, Sharjah, UAE</span>
-                <span className={styles.arabicAddress} lang="ar" dir="rtl">خورفكان، الشارع العام، لولولية، الشارقة، الإمارات العربية المتحدة</span>
+                <span>Khorfakkan Main Street, Lulayyah, Sharjah, UAE</span>
+                <span className={styles.arabicAddress} lang="ar" dir="rtl">خورفكان، الشارع العام، اللؤلؤية، الشارقة، الإمارات العربية المتحدة</span>
               </div>
             </div>
           </ScrollReveal>
@@ -34,11 +34,11 @@ export default function Contact() {
         {/* Right Column: Map */}
         <div className={styles.mapColumn}>
           <iframe
-            src="https://www.google.com/maps?q=Khorfakkan%20Main%20Street%2C%20Louloulia%2C%20Sharjah%2C%20UAE&output=embed"
+            src="https://www.google.com/maps?q=Khorfakkan%20Main%20Street%2C%20Lulayyah%2C%20Sharjah%2C%20UAE&output=embed"
             allowFullScreen
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Map of Khorfakkan Main Street, Louloulia, Sharjah"
+            title="Map of Khorfakkan Main Street, Lulayyah, Sharjah"
             className={styles.mapIframe}
           />
         </div>

@@ -19,18 +19,18 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Baith Al Khour Furniture | Sofas & Interiors in Sharjah",
-  description: "Discover sofas, upholstery, carpets, curtains, and interior design at Baith Al Khour Furniture in Louloulia, Sharjah, UAE.",
+  description: "Discover sofas, upholstery, carpets, curtains, and interior design at Baith Al Khour Furniture in Lulayyah, Sharjah, UAE.",
   keywords: ["Baith Al Khour Furniture", "Sharjah furniture", "sofas", "upholstery", "carpets", "curtains", "interior design"],
   openGraph: {
     title: "Baith Al Khour Furniture",
-    description: "Furniture and interiors in Louloulia, Sharjah.",
+    description: "Furniture and interiors in Lulayyah, Sharjah.",
     siteName: "Baith Al Khour Furniture",
     locale: "en_AE",
     type: "website",
   },
   other: {
     "geo.region": "AE-SH",
-    "geo.placename": "Louloulia, Sharjah"
+    "geo.placename": "Lulayyah, Sharjah"
   }
 };
 
@@ -42,7 +42,7 @@ const jsonLd = {
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Khorfakkan Main Street",
-    "addressLocality": "Louloulia",
+    "addressLocality": "Lulayyah",
     "addressRegion": "Sharjah",
     "addressCountry": "AE"
   }

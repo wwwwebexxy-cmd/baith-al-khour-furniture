@@ -26,7 +26,7 @@ export default function About() {
             <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>About Us</h2>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.2}>
-            <h3 className={styles.heading}>FURNITURE AND INTERIORS IN LOULOULIA, SHARJAH</h3>
+            <h3 className={styles.heading}>FURNITURE AND INTERIORS IN LULAYYAH, SHARJAH</h3>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.3}>
             <p className={styles.paragraph}>
