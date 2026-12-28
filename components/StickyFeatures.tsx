@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import styles from "./StickyFeatures.module.css";
 import ScrollReveal from "./ScrollReveal";
 import Image from "next/image";
@@ -43,6 +44,60 @@ const videos = [
   // { src: "/videos/lounge-chair-showcase.mp4", label: "Lounge chair furniture showcase" },
   { src: "/videos/furniture-project-showcase.mp4", label: "Baith Al Khour Furniture project video" },
 ];
+
+function AutoPlayVideo({ src, label }: (typeof videos)[number]) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const tryToPlay = () => {
+      if (!video.paused) return;
+      video.muted = true;
+      void video.play().catch(() => {});
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) tryToPlay();
+      },
+      { threshold: 0.25 }
+    );
+    const resumeWhenVisible = () => {
+      if (!document.hidden) tryToPlay();
+    };
+
+    observer.observe(video);
+    video.addEventListener("canplay", tryToPlay);
+    document.addEventListener("visibilitychange", resumeWhenVisible);
+
+    return () => {
+      observer.disconnect();
+      video.removeEventListener("canplay", tryToPlay);
+      document.removeEventListener("visibilitychange", resumeWhenVisible);
+    };
+  }, []);
+
+  return (
+    <video
+      ref={videoRef}
+      className={styles.mainVideo}
+      width={478}
+      height={850}
+      controls
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      aria-label={label}
+    >
+      <source src={src} type="video/mp4" />
+      Your browser does not support video playback.
+    </video>
+  );
+}
 
 export default function StickyFeatures() {
   return (
@@ -122,10 +177,7 @@ export default function StickyFeatures() {
         <div className={styles.videoSection} role="region" aria-label="Furniture videos">
           {videos.map((video, index) => (
             <ScrollReveal key={video.src} direction="up" delay={0.1 + index * 0.1} className={styles.videoCard}>
-              <video className={styles.mainVideo} width={478} height={850} controls autoPlay muted loop playsInline preload="metadata" aria-label={video.label}>
-                <source src={video.src} type="video/mp4" />
-                Your browser does not support video playback.
-              </video>
+              <AutoPlayVideo src={video.src} label={video.label} />
             </ScrollReveal>
           ))}
         </div>
