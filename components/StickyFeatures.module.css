@@ -173,10 +173,10 @@
 
 .videoSection {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 230px));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   justify-content: center;
   width: 100%;
-  max-width: 992px;
+  max-width: 900px;
   gap: 1.5rem;
   margin: 1.25rem auto 0;
   padding-top: 2rem;
@@ -200,10 +200,6 @@
   object-fit: contain;
 }
 
-@media (max-width: 992px) {
-  .videoSection { grid-template-columns: repeat(2, minmax(0, 230px)); }
-}
-
 @media (max-width: 700px) {
   .sectionContainer { padding: 2rem 1rem 3rem; }
   .serviceIntro { margin-bottom: 1.5rem; }
@@ -225,6 +221,22 @@
     max-width: 480px;
     gap: 1rem;
     margin-top: 1rem;
+  }
+  .videoCard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: min(100%, 230px);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .videoSection {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 360px;
+  }
+  .videoCard:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: 100%;
   }
 }
 
