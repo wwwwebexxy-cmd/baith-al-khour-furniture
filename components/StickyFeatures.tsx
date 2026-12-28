@@ -122,7 +122,7 @@ export default function StickyFeatures() {
         <div className={styles.videoSection} role="region" aria-label="Furniture videos">
           {videos.map((video, index) => (
             <ScrollReveal key={video.src} direction="up" delay={0.1 + index * 0.1} className={styles.videoCard}>
-              <video className={styles.mainVideo} width={478} height={850} autoPlay muted loop playsInline preload="metadata" aria-label={video.label}>
+              <video className={styles.mainVideo} width={478} height={850} controls autoPlay muted loop playsInline preload="metadata" aria-label={video.label}>
                 <source src={video.src} type="video/mp4" />
                 Your browser does not support video playback.
               </video>
