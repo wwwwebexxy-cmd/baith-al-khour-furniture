@@ -40,8 +40,10 @@ const gallery: GalleryItem[] = [
 
 const videos = [
   { src: "/videos/baith.mp4", label: "Baith Al Khour Furniture interior work" },
-  { src: "/videos/miniature-bed-showcase.mp4", label: "Upholstered bed design showcase" },
+  // { src: "/videos/miniature-bed-showcase.mp4", label: "Upholstered bed design showcase" },
   // { src: "/videos/lounge-chair-showcase.mp4", label: "Lounge chair furniture showcase" },
+  { src: "/videos/WhatsApp Video 2026-12-28 at 9.26.30 PM.mp4", label: "Baith Al Khour Furniture video 1" },
+  { src: "/videos/WhatsApp Video 2026-12-28 at 9.26.31 PM.mp4", label: "Baith Al Khour Furniture video 2" },
   { src: "/videos/furniture-project-showcase.mp4", label: "Baith Al Khour Furniture project video" },
 ];
 
