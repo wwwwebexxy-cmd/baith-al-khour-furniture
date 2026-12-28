@@ -85,7 +85,6 @@ function AutoPlayVideo({ src, label }: (typeof videos)[number]) {
       className={styles.mainVideo}
       width={478}
       height={850}
-      controls
       autoPlay
       muted
       loop
